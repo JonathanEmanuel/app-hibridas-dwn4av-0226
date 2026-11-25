@@ -1,0 +1,11 @@
+header {
+    min-height: 15vh;
+}
+
+main {
+    min-height: 75vh;
+}
+
+footer {
+    min-height: 10vh;
+}
